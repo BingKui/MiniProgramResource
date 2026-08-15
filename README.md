@@ -1,3 +1,5 @@
+
+
 # MiniProgramResource
 小程序演示项目，各种效果的演示。
 
@@ -23,7 +25,7 @@
 
 > 漂浮物
 
-![rain](/images/flotage.gif)
+![flotage](/images/flotage.gif)
 
 ## 开源协议
 
